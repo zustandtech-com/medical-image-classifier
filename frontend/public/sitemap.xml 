@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
+        xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0"
+        xmlns:geo="http://www.google.com/schemas/sitemap-geo/0.2">
+  
+  <url>
+    <loc>https://www.zustandtech.com/</loc>
+    <lastmod>2024-03-24T10:00:00+00:00</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.zustandtech.com/images/og-image.jpg</image:loc>
+      <image:title>AI Pneumonia Detection System</image:title>
+      <image:caption>Chest X-ray analysis with AI heatmap visualization</image:caption>
+    </image:image>
+  </url>
+  
+  <url>
+    <loc>https://www.zustandtech.com/about</loc>
+    <lastmod>2024-03-24T10:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zustandtech.com/technology</loc>
+    <lastmod>2024-03-24T10:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zustandtech.com/privacy-policy</loc>
+    <lastmod>2024-03-24T10:00:00+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zustandtech.com/terms-of-service</loc>
+    <lastmod>2024-03-24T10:00:00+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zustandtech.com/medical-disclaimer</loc>
+    <lastmod>2024-03-24T10:00:00+00:00</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zustandtech.com/blog/how-ai-detects-pneumonia</loc>
+    <lastmod>2024-03-24T10:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zustandtech.com/blog/accuracy-of-ai-in-medical-imaging</loc>
+    <lastmod>2024-03-24T10:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.zustandtech.com/case-studies/pneumonia-detection</loc>
+    <lastmod>2024-03-24T10:00:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>

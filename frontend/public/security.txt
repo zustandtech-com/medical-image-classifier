@@ -1,0 +1,10 @@
+# Security Policy for ZustandTech
+Contact: mailto:security@zustandtech.com
+Contact: https://www.zustandtech.com/security
+Encryption: https://www.zustandtech.com/pgp-key.asc
+Acknowledgments: https://www.zustandtech.com/security/hall-of-fame
+Preferred-Languages: en, hi
+Canonical: https://www.zustandtech.com/.well-known/security.txt
+Policy: https://www.zustandtech.com/security-policy
+Hiring: https://www.zustandtech.com/careers
+Expires: 2025-03-24T10:00:00.000Z

@@ -1,0 +1,49 @@
+# robots.txt for ZustandTech Medical AI Application
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /private/
+Disallow: /admin/
+Disallow: /uploads/temp/
+Disallow: /static/media/temp/
+
+# Allow crawling of important resources
+Allow: /static/css/
+Allow: /static/js/
+Allow: /images/
+Allow: /uploads/gradcam/
+
+# Sitemap location
+Sitemap: https://www.zustandtech.com/sitemap.xml
+
+# Crawl delay for bots (optional)
+Crawl-delay: 10
+
+# Specific bot rules
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 5
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 5
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: Facebookbot
+Allow: /
+
+# Block malicious bots
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+# Allow all other bots
+User-agent: *
+Allow: /

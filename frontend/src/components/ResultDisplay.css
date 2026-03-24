@@ -1,0 +1,220 @@
+.result-display {
+    animation: fadeIn 0.5s ease-in;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  .result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  
+  .result-header h2 {
+    color: white;
+    font-size: 1.8rem;
+  }
+  
+  .reset-button {
+    background: white;
+    color: #667eea;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 50px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s;
+  }
+  
+  .reset-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  .result-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .image-section {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .image-section h3 {
+    margin-bottom: 1rem;
+    color: #333;
+  }
+  
+  .result-image {
+    width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+  }
+  
+  .heatmap-note {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #666;
+    text-align: center;
+  }
+  
+  .diagnosis-section {
+    background: white;
+    border-radius: 15px;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  .diagnosis-card {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .diagnosis-badge {
+    text-align: center;
+    padding: 1rem;
+    border-radius: 10px;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+  }
+  
+  .confidence-meter {
+    margin-bottom: 2rem;
+  }
+  
+  .confidence-label {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+  }
+  
+  .meter-bar {
+    height: 30px;
+    background: #e0e0e0;
+    border-radius: 15px;
+    overflow: hidden;
+  }
+  
+  .meter-fill {
+    height: 100%;
+    transition: width 0.5s ease;
+    border-radius: 15px;
+  }
+  
+  .probability-details {
+    margin-bottom: 2rem;
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 10px;
+  }
+  
+  .probability-bars {
+    margin-top: 1rem;
+  }
+  
+  .prob-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.8rem;
+  }
+  
+  .prob-item span:first-child {
+    width: 80px;
+    font-weight: 600;
+  }
+  
+  .prob-bar-container {
+    flex: 1;
+    height: 20px;
+    background: #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  .prob-bar {
+    height: 100%;
+    transition: width 0.5s ease;
+    border-radius: 10px;
+  }
+  
+  .recommendations {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background: #f8f9fa;
+    border-radius: 10px;
+  }
+  
+  .recommendations h4 {
+    margin-bottom: 1rem;
+    color: #333;
+  }
+  
+  .recommendations ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  
+  .recommendations li {
+    margin-bottom: 0.5rem;
+    padding-left: 1.5rem;
+    position: relative;
+    color: #666;
+  }
+  
+  .recommendations li:before {
+    position: absolute;
+    left: 0;
+  }
+  
+  .disclaimer-note {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    background: #fff3cd;
+    border-left: 4px solid #ffc107;
+    border-radius: 5px;
+  }
+  
+  .disclaimer-note p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #856404;
+  }
+  
+  @media (max-width: 768px) {
+    .result-header {
+      flex-direction: column;
+      text-align: center;
+    }
+    
+    .result-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .diagnosis-badge {
+      font-size: 1.2rem;
+    }
+  }

@@ -1,0 +1,116 @@
+{
+    "name": "zustandtech-medical-ai",
+    "version": "1.0.0",
+    "private": true,
+    "homepage": "https://www.zustandtech.com",
+    "description": "AI-powered pneumonia detection from chest X-rays with Grad-CAM visualization",
+    "author": {
+        "name": "ZustandTech",
+        "email": "contact@zustandtech.com",
+        "url": "https://www.zustandtech.com"
+    },
+    "keywords": [
+        "medical-ai",
+        "pneumonia-detection",
+        "chest-xray-analysis",
+        "deep-learning",
+        "healthcare-ai",
+        "medical-imaging",
+        "grad-cam",
+        "tensorflow",
+        "react",
+        "zustandtech"
+    ],
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/zustandtech/medical-image-classifier"
+    },
+    "bugs": {
+        "url": "https://github.com/zustandtech/medical-image-classifier/issues"
+    },
+    "dependencies": {
+        "axios": "^1.13.6",
+        "framer-motion": "^12.38.0",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "react-dropzone": "^14.2.3",
+        "react-helmet": "^6.1.0",
+        "react-helmet-async": "^3.0.0",
+        "react-icons": "^5.6.0",
+        "react-loader-spinner": "^5.3.4",
+        "react-router-dom": "^6.30.3",
+        "react-toastify": "^9.1.3"
+    },
+    "scripts": {
+        "start": "react-scripts start",
+        "build": "react-scripts build",
+        "test": "react-scripts test",
+        "eject": "react-scripts eject",
+        "predeploy": "npm run build",
+        "deploy": "gh-pages -d build",
+        "analyze": "source-map-explorer 'build/static/js/*.js'",
+        "lint": "eslint src --ext .js,.jsx",
+        "lint:fix": "eslint src --ext .js,.jsx --fix",
+        "format": "prettier --write \"src/**/*.{js,jsx,css,md}\""
+    },
+    "devDependencies": {
+        "@testing-library/jest-dom": "^6.9.1",
+        "@testing-library/react": "^14.3.1",
+        "@testing-library/user-event": "^14.6.1",
+        "eslint": "^8.56.0",
+        "eslint-config-react-app": "^7.0.1",
+        "eslint-plugin-jsx-a11y": "^6.8.0",
+        "eslint-plugin-react": "^7.33.2",
+        "eslint-plugin-react-hooks": "^4.6.0",
+        "gh-pages": "^6.1.0",
+        "prettier": "^3.2.0",
+        "react-scripts": "5.0.1",
+        "source-map-explorer": "^2.5.3",
+        "web-vitals": "^3.5.2"
+    },
+    "browserslist": {
+        "production": [
+            ">0.2%",
+            "not dead",
+            "not op_mini all",
+            "not ie > 0"
+        ],
+        "development": [
+            "last 1 chrome version",
+            "last 1 firefox version",
+            "last 1 safari version"
+        ]
+    },
+    "engines": {
+        "node": ">=14.0.0",
+        "npm": ">=6.0.0"
+    },
+    "eslintConfig": {
+        "extends": [
+            "react-app",
+            "react-app/jest"
+        ],
+        "rules": {
+            "no-unused-vars": "warn",
+            "react/prop-types": "off"
+        }
+    },
+    "proxy": "http://localhost:5000",
+    "jest": {
+        "collectCoverageFrom": [
+            "src/**/*.{js,jsx}",
+            "!src/**/*.test.{js,jsx}",
+            "!src/index.js",
+            "!src/serviceWorker.js"
+        ],
+        "coverageThreshold": {
+            "global": {
+                "branches": 70,
+                "functions": 70,
+                "lines": 70,
+                "statements": 70
+            }
+        }
+    }
+}
